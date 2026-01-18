@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>LMS Courses</title>
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-slate-100 min-h-screen">
+
+<!-- NAVBAR -->
+<nav class="bg-indigo-600 text-white px-6 py-4 flex justify-between items-center">
+  <h1 class="text-xl font-bold">LMS Portal</h1>
+  <div class="space-x-4">
+    <a href="index.html" class="hover:underline">Home</a>
+    <a href="courses.html" class="hover:underline">Courses</a>
+    <a href="enroll.html" class="hover:underline">Enroll</a>
+  </div>
+</nav>
+
+<!-- HEADER -->
+<header class="text-center py-10">
+  <h2 class="text-3xl font-bold text-gray-800">Explore Our Courses</h2>
+  <p class="text-gray-600 mt-2">Learn modern computing skills</p>
+</header>
+
+<!-- FILTERS -->
+<div class="flex justify-center gap-4 mb-8">
+  <input
+    id="search"
+    type="text"
+    placeholder="Search course..."
+    class="px-4 py-2 rounded shadow w-64"
+  />
+
+  <select
+    id="category"
+    class="px-4 py-2 rounded shadow"
+  >
+    <option value="All">All Categories</option>
+    <option value="Programming">Programming</option>
+    <option value="AI">AI</option>
+    <option value="Hardware">Hardware</option>
+    <option value="Networking">Networking</option>
+    <option value="Data">Data</option>
+    <option value="Computing">Computing</option>
+    <option value="Security">Security</option>
+
+  </select>
+</div>
+
+<!-- COURSE GRID -->
+<section
+  id="courseList"
+  class="max-w-6xl mx-auto grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6 px-4"
+></section>
+
+<!-- JS -->
+<script src="js/data.js"></script>
+<script src="js/courses.js"></script>
+
+</body>
+</html>

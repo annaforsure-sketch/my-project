@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Admin</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<h1>Admin Panel</h1>
+
+<form id="adminForm">
+  <input type="text" placeholder="Course Title" required>
+  <input type="text" placeholder="Category" required>
+  <button>Add Course</button>
+</form>
+
+<p>This simulates backend course creation.</p>
+
+<script>
+document.getElementById("adminForm").addEventListener("submit", e => {
+  e.preventDefault();
+  alert("Course sent to server (conceptually)");
+});
+</script>
+
+</body>
+</html>
