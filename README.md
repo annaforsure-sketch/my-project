@@ -11,7 +11,7 @@ It allows users to browse courses, enroll, and interact with educational content
 - Admin panel
 - Responsive UI design
 - Organized CSS and JavaScript structure
-- 
+ 
 ## Technologies Used
 - HTML
 - CSS
